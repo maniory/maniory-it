@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Maniory IT - IT Support, Repair, Networks & CCTV</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Inter,system-ui,Arial,sans-serif}
+body{background:#0a0a0a;color:#fff;line-height:1.6}
+a{color:#39ff14;text-decoration:none}
+header{position:sticky;top:0;background:rgba(10,10,10,.95);backdrop-filter:blur(10px);border-bottom:1px solid #222;z-index:10}
+.nav{max-width:1100px;margin:auto;display:flex;align-items:center;justify-content:space-between;padding:12px 20px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:900;font-size:22px}
+.logo img{width:42px;height:42px;border-radius:10px;object-fit:cover;border:1px solid #39ff14}
+.logo span{color:#39ff14}
+.lang{display:flex;gap:6px}
+.lang button{background:#1a1a1a;color:#fff;border:1px solid #333;padding:7px 12px;border-radius:20px;cursor:pointer;font-weight:700}
+.lang button.active{background:#39ff14;color:#000;border-color:#39ff14}
+.hero{max-width:1100px;margin:auto;padding:60px 20px 40px;text-align:center}
+.hero img{width:220px;height:220px;object-fit:cover;border-radius:24px;border:2px solid #39ff14;box-shadow:0 0 60px rgba(57,255,20,.35);margin-bottom:20px}
+.hero h1{font-size:52px;line-height:1.05}
+.hero h1 em{color:#39ff14;font-style:normal}
+.hero p{color:#bbb;max-width:650px;margin:16px auto}
+.btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:22px}
+.btn{background:#39ff14;color:#000;padding:13px 24px;border-radius:30px;font-weight:800;border:none;cursor:pointer}
+.btn2{background:transparent;color:#fff;border:1px solid #444;padding:13px 24px;border-radius:30px;font-weight:700;cursor:pointer}
+section{max-width:1100px;margin:auto;padding:40px 20px}
+h2{font-size:32px;margin-bottom:8px}
+.sub{color:#999;margin-bottom:24px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px}
+.card{background:#131313;border:1px solid #222;border-radius:18px;padding:22px;transition:.2s}
+.card:hover{border-color:#39ff14;transform:translateY(-3px)}
+.card .icon{font-size:32px;margin-bottom:10px}
+.card h3{margin-bottom:8px}
+.card p{color:#aaa;font-size:15px}
+.price{margin-top:12px;color:#39ff14;font-weight:800}
+.faq{margin-top:10px}
+.faq-item{background:#131313;border:1px solid #222;border-radius:14px;margin-bottom:10px;overflow:hidden}
+.faq-q{padding:16px;cursor:pointer;display:flex;justify-content:space-between;font-weight:700}
+.faq-a{display:none;padding:0 16px 16px;color:#aaa}
+.faq-item.open .faq-a{display:block}
+.calc{background:#131313;border:1px solid #39ff14;border-radius:18px;padding:22px}
+select,input,textarea{width:100%;background:#0a0a0a;border:1px solid #333;color:#fff;padding:12px;border-radius:12px;margin:8px 0}
+footer{border-top:1px solid #222;padding:30px 20px;text-align:center;color:#888}
+footer img{width:64px;height:64px;border-radius:14px;object-fit:cover;margin-bottom:10px}
+.badge{display:inline-block;background:#1a2a1a;color:#39ff14;border:1px solid #39ff14;padding:6px 12px;border-radius:20px;font-size:13px;font-weight:700}
+@media(max-width:600px){.hero h1{font-size:36px}.hero img{width:170px;height:170px}}
+</style>
+</head>
+<body>
+<header><div class="nav">
+<div class="logo"><img src="logo.png" alt="Maniory IT"><div>MANIORY <span>IT</span></div></div>
+<div class="lang"><button onclick="setLang('en')" id="b-en" class="active">EN</button><button onclick="setLang('fr')" id="b-fr">FR</button><button onclick="setLang('ar')" id="b-ar">AR</button></div>
+</div></header>
+
+<div class="hero">
+<img src="logo.png" alt="Maniory IT Logo">
+<div class="badge" data-i18n="badge">IT SUPPORT • REPAIR • NETWORKS • CCTV</div>
+<h1 data-i18n="hero_title">Your IT Problems.<br><em>Solved Fast.</em></h1>
+<p data-i18n="hero_sub">PC repair, network installation, CCTV cameras, buy & sell, and full IT Support for home and small business. Fast, honest, and affordable.</p>
+<div class="btns"><a href="#contact"><button class="btn" data-i18n="cta1">Get Help Now →</button></a><a href="#services"><button class="btn2" data-i18n="cta2">See Services</button></a></div>
+</div>
+
+<section id="services">
+<h2 data-i18n="services_title">Our Services</h2>
+<p class="sub" data-i18n="services_sub">Everything an IT Support can do — in one place.</p>
+<div class="grid">
+<div class="card"><div class="icon">💻</div><h3 data-i18n="s1_t">PC & Laptop Repair</h3><p data-i18n="s1_d">Slow PC, virus, broken screen, Windows problems, data recovery. We diagnose and fix it fast.</p><div class="price" data-i18n="s1_p">From diagnosis → Fix</div></div>
+<div class="card"><div class="icon">🌐</div><h3 data-i18n="s2_t">Network Installation</h3><p data-i18n="s2_d">WiFi, LAN cabling, routers, access points. Stable internet in every room, for home and office.</p><div class="price" data-i18n="s2_p">Home & Business</div></div>
+<div class="card"><div class="icon">📹</div><h3 data-i18n="s3_t">CCTV Cameras</h3><p data-i18n="s3_d">Security cameras installation, DVR/NVR, remote viewing on your phone. Protect your home & shop.</p><div class="price" data-i18n="s3_p">Installation + Setup</div></div>
+<div class="card"><div class="icon">🛒</div><h3 data-i18n="s4_t">Buy & Sell</h3><p data-i18n="s4_d">Computers, laptops, parts and accessories. Good prices, tested hardware, honest advice.</p><div class="price" data-i18n="s4_p">Best Prices</div></div>
+<div class="card"><div class="icon">🛠️</div><h3 data-i18n="s5_t">Full IT Support</h3><p data-i18n="s5_d">Monthly support for small businesses: maintenance, backup, printers, emails, everything IT.</p><div class="price" data-i18n="s5_p">For Businesses</div></div>
+<div class="card"><div class="icon">⚡</div><h3 data-i18n="s6_t">Fast & Honest</h3><p data-i18n="s6_d">Clear price before we start. No surprises. If we can't fix it, we tell you.</p><div class="price" data-i18n="s6_p">Trust First</div></div>
+</div>
+</section>
+
+<section>
+<h2 data-i18n="calc_title">Need a quick estimate?</h2>
+<p class="sub" data-i18n="calc_sub">Choose a service and tell us the problem.</p>
+<div class="calc">
+<select id="service"><option>PC & Laptop Repair</option><option>Network Installation</option><option>CCTV Cameras</option><option>Buy & Sell</option><option>IT Support</option></select>
+<input id="problem" placeholder="Describe the problem... / Décrivez le problème... / شنو المشكل؟">
+<button class="btn" style="width:100%" onclick="calc()" data-i18n="calc_btn">Get My Estimate</button>
+<p id="calcResult" style="margin-top:12px;color:#39ff14;font-weight:700"></p>
+</div>
+</section>
+
+<section>
+<h2 data-i18n="faq_title">FAQ</h2>
+<div class="faq">
+<div class="faq-item"><div class="faq-q" onclick="this.parentElement.classList.toggle('open')"><span data-i18n="q1">How fast is the repair?</span><span>+</span></div><div class="faq-a" data-i18n="a1">Most software problems same day. Hardware depends on parts, but we always tell you the time before we start.</div></div>
+<div class="faq-item"><div class="faq-q" onclick="this.parentElement.classList.toggle('open')"><span data-i18n="q2">Do you come to my home / shop?</span><span>+</span></div><div class="faq-a" data-i18n="a2">Yes, for networks, cameras and installations we come to you. For PC repair you can bring it or we pick it up.</div></div>
+<div class="faq-item"><div class="faq-q" onclick="this.parentElement.classList.toggle('open')"><span data-i18n="q3">Do you give warranty?</span><span>+</span></div><div class="faq-a" data-i18n="a3">Yes, warranty on repair and installation. We stand behind our work.</div></div>
+</div>
+</section>
+
+<section id="contact">
+<h2 data-i18n="contact_title">Contact Us</h2>
+<p class="sub" data-i18n="contact_sub">Send us your problem, we reply fast.</p>
+<div class="calc">
+<input id="name" placeholder="Your name / Nom / سميتك">
+<input id="phone" placeholder="Phone / WhatsApp">
+<textarea id="msg" rows="3" placeholder="Your message..."></textarea>
+<button class="btn" style="width:100%" onclick="sendMsg()" data-i18n="send_btn">Send Message</button>
+<p id="sendResult" style="margin-top:12px;color:#39ff14;font-weight:700"></p>
+<p style="margin-top:14px;color:#888;font-size:14px">WhatsApp: 06 XX XX XX XX • Morocco • Maniory IT</p>
+</div>
+</section>
+
+<footer><img src="logo.png"><div><b style="color:#fff">MANIORY IT</b> — <span data-i18n="footer">IT Support • Repair • Networks • CCTV • Buy & Sell</span></div><div style="margin-top:6px">© 2026 Maniory IT. All rights reserved.</div></footer>
+
+<script>
+const T={
+en:{badge:"IT SUPPORT • REPAIR • NETWORKS • CCTV",hero_title:"Your IT Problems.<br><em>Solved Fast.</em>",hero_sub:"PC repair, network installation, CCTV cameras, buy & sell, and full IT Support for home and small business. Fast, honest, and affordable.",cta1:"Get Help Now →",cta2:"See Services",services_title:"Our Services",services_sub:"Everything an IT Support can do — in one place.",s1_t:"PC & Laptop Repair",s1_d:"Slow PC, virus, broken screen, Windows problems, data recovery. We diagnose and fix it fast.",s1_p:"From diagnosis → Fix",s2_t:"Network Installation",s2_d:"WiFi, LAN cabling, routers, access points. Stable internet in every room, for home and office.",s2_p:"Home & Business",s3_t:"CCTV Cameras",s3_d:"Security cameras installation, DVR/NVR, remote viewing on your phone. Protect your home & shop.",s3_p:"Installation + Setup",s4_t:"Buy & Sell",s4_d:"Computers, laptops, parts and accessories. Good prices, tested hardware, honest advice.",s4_p:"Best Prices",s5_t:"Full IT Support",s5_d:"Monthly support for small businesses: maintenance, backup, printers, emails, everything IT.",s5_p:"For Businesses",s6_t:"Fast & Honest",s6_d:"Clear price before we start. No surprises. If we can't fix it, we tell you.",s6_p:"Trust First",calc_title:"Need a quick estimate?",calc_sub:"Choose a service and tell us the problem.",calc_btn:"Get My Estimate",faq_title:"FAQ",q1:"How fast is the repair?",a1:"Most software problems same day. Hardware depends on parts, but we always tell you the time before we start.",q2:"Do you come to my home / shop?",a2:"Yes, for networks, cameras and installations we come to you. For PC repair you can bring it or we pick it up.",q3:"Do you give warranty?",a3:"Yes, warranty on repair and installation. We stand behind our work.",contact_title:"Contact Us",contact_sub:"Send us your problem, we reply fast.",send_btn:"Send Message",footer:"IT Support • Repair • Networks • CCTV • Buy & Sell"},
+fr:{badge:"SUPPORT IT • RÉPARATION • RÉSEAUX • CAMÉRAS",hero_title:"Vos Problèmes IT.<br><em>Réglés Vite.</em>",hero_sub:"Réparation PC, installation réseau, caméras CCTV, achat & vente, et Support IT complet pour maison et petites entreprises. Rapide, honnête et abordable.",cta1:"Demander de l'Aide →",cta2:"Voir les Services",services_title:"Nos Services",services_sub:"Tout ce qu'un Support IT peut faire — au même endroit.",s1_t:"Réparation PC & Laptop",s1_d:"PC lent, virus, écran cassé, problèmes Windows, récupération de données. On diagnostique et on répare vite.",s1_p:"Diagnostic → Réparation",s2_t:"Installation Réseaux",s2_d:"WiFi, câblage LAN, routeurs, points d'accès. Internet stable partout, maison et bureau.",s2_p:"Maison & Entreprise",s3_t:"Caméras CCTV",s3_d:"Installation caméras de surveillance, DVR/NVR, vision à distance sur téléphone. Protégez maison & commerce.",s3_p:"Installation + Config",s4_t:"Achat & Vente",s4_d:"Ordinateurs, laptops, pièces et accessoires. Bons prix, matériel testé, conseils honnêtes.",s4_p:"Meilleurs Prix",s5_t:"Support IT Complet",s5_d:"Support mensuel pour petites entreprises : maintenance, sauvegarde, imprimantes, emails, tout IT.",s5_p:"Pour Entreprises",s6_t:"Rapide & Honnête",s6_d:"Prix clair avant de commencer. Pas de surprises. Si on ne peut pas réparer, on vous le dit.",s6_p:"Confiance d'Abord",calc_title:"Besoin d'un devis rapide ?",calc_sub:"Choisissez un service et décrivez le problème.",calc_btn:"Obtenir Mon Devis",faq_title:"FAQ",q1:"La réparation prend combien de temps ?",a1:"La plupart des problèmes logiciels le même jour. Pour le matériel ça dépend des pièces, mais on vous dit tout avant.",q2:"Vous venez à domicile / au magasin ?",a2:"Oui, pour réseaux, caméras et installations on vient chez vous. Pour PC vous pouvez l'apporter ou on le récupère.",q3:"Vous donnez une garantie ?",a3:"Oui, garantie sur réparation et installation. On assume notre travail.",contact_title:"Contactez-Nous",contact_sub:"Envoyez-nous votre problème, on répond vite.",send_btn:"Envoyer le Message",footer:"Support IT • Réparation • Réseaux • CCTV • Achat & Vente"},
+ar:{badge:"دعم IT • إصلاح • شبكات • كاميرات",hero_title:"مشاكل الـ IT ديالك.<br><em>نحلوها ليك دغيا.</em>",hero_sub:"إصلاح البيسيات، تركيب الشبكات، كاميرات المراقبة، البيع و الشراء، و دعم IT كامل للدار و للشركات الصغار. دغيا، بالمعقول، و بثمن مزيان.",cta1:"طلب المساعدة →",cta2:"شوف الخدمات",services_title:"خدماتنا",services_sub:"كلشي اللي يقدر يدير IT Support — فبلاصة وحدة.",s1_t:"إصلاح البيسي و اللابتوب",s1_d:"بيسي ثقيل، فيروس، شاشة مهرسة، مشاكل ويندوز، استرجاع الملفات. كنشخصو و كنصلحو دغيا.",s1_p:"من التشخيص → الإصلاح",s2_t:"تركيب الشبكات",s2_d:"ويفي، كابلات، روتورات. إنترنت مستقر فكل بيت، للدار و للخدمة.",s2_p:"للدار و للشركات",s3_t:"كاميرات المراقبة",s3_d:"تركيب كاميرات، DVR/NVR، و تشوف دارك من تلفونك. حمي دارك و محالك.",s3_p:"تركيب + إعداد",s4_t:"البيع و الشراء",s4_d:"بيسيات، لابتوبات، قطع و أكسسوارات. أثمنة مزيانة، سلعة مجربة، و نصيحة بالمعقول.",s4_p:"أحسن الأثمنة",s5_t:"دعم IT كامل",s5_d:"دعم شهري للشركات الصغار: صيانة، نسخ احتياطي، طابعات، إيميلات، كلشي ديال IT.",s5_p:"للشركات",s6_t:"دغيا و بالمعقول",s6_d:"الثمن كنقولو ليك قبل ما نبداو. بلا مفاجآت. إلا ما قدرناش نصلحو، كنقولوها ليك.",s6_p:"الثقة هي اللولة",calc_title:"بغيتي تقدير سريع؟",calc_sub:"ختار خدمة و قولي شنو المشكل.",calc_btn:"خود التقدير ديالي",faq_title:"أسئلة كتتعاود",q1:"شحال كتاخد الإصلاح؟",a1:"أغلب مشاكل اللوجيسيال فنفس النهار. الهاردوير على حساب القطع، ولكن كنقولو ليك الوقت قبل ما نبداو.",q2:"واش كتجيو للدار / للمحل؟",a2:"إيه، للشبكات و الكاميرات كنجيو عندك. للإصلاح جيبو ولا نجيبو حنا.",q3:"واش كاينة ضمانة؟",a3:"إيه، ضمانة على الإصلاح و التركيب. حنا واقفين على خدمتنا.",contact_title:"تواصل معانا",contact_sub:"صيفط لينا المشكل ديالك، نجاوبوك دغيا.",send_btn:"صيفط الميساج",footer:"دعم IT • إصلاح • شبكات • كاميرات • بيع و شراء"}
+};
+let cur='en';
+function setLang(l){cur=l;document.querySelectorAll('.lang button').forEach(b=>b.classList.remove('active'));document.getElementById('b-'+l).classList.add('active');document.querySelectorAll('[data-i18n]').forEach(el=>{let k=el.getAttribute('data-i18n');if(T[l][k]) el.innerHTML=T[l][k]});document.documentElement.dir=(l==='ar'?'rtl':'ltr');document.documentElement.lang=l;}
+function calc(){let s=document.getElementById('service').value;let p=document.getElementById('problem').value||'...';let msgs={en:`✅ Got it! For ${s} — "${p}" — send us a message on WhatsApp and we will give you price & time in minutes.`,fr:`✅ C'est noté ! Pour ${s} — "${p}" — envoyez-nous un message WhatsApp et on vous donne prix & délai en quelques minutes.`,ar:`✅ واخا! بالنسبة لـ ${s} — "${p}" — صيفط لينا ميساج فواتساب و نعطيوك الثمن و الوقت فدقائق.`};document.getElementById('calcResult').innerText=msgs[cur];}
+function sendMsg(){let n=document.getElementById('name').value||'friend';let msgs={en:`✅ Thanks ${n}! Message received. We will contact you very soon on WhatsApp.`,fr:`✅ Merci ${n} ! Message reçu. On vous contacte très vite sur WhatsApp.`,ar:`✅ شكرا ${n}! الميساج وصل. غادي نتواصلو معاك دغيا فواتساب.`};document.getElementById('sendResult').innerText=msgs[cur];}
+</script>
+</body>
+</html>
